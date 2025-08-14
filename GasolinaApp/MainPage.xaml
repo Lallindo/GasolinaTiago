@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GasolinaApp.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label 
+                Text="Preço do etanol:" />
+            <Entry 
+                x:Name="txtEtanol" 
+                Placeholder="R$" 
+                x:DataType="Entry"/>
+            
+            <Label 
+                Text="Preço da gasolina:" />
+            <Entry 
+                x:Name="txtGasolina" 
+                Placeholder="R$"
+                x:DataType="Entry" />
+
+            <Button 
+                Text="Qual compensa mais?" 
+                Clicked="Button_Clicked"/> 
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
